@@ -31,7 +31,10 @@
      "site": "Apartments.com",
      "url": "https://www.apartments.com/469-hurston-circle-charlotte-nc/pdv86xs/"
     }
-   ]
+   ],
+   "condition": "Remodeled",
+   "built": "about 2006",
+   "conditionNote": "listing says updated"
   },
   {
    "name": "1420 W 4th St",
@@ -59,7 +62,10 @@
      "site": "Apartments.com",
      "url": "https://www.apartments.com/1420-w-4th-st-charlotte-nc/4hdt2jj/"
     }
-   ]
+   ],
+   "condition": "New",
+   "built": "2017",
+   "conditionNote": ""
   },
   {
    "name": "1508 Walnut View Dr, Unit 40",
@@ -91,7 +97,10 @@
      "site": "Apartments.com",
      "url": "https://www.apartments.com/1508-walnut-view-dr-charlotte-nc/403czdk/"
     }
-   ]
+   ],
+   "condition": "Mix",
+   "built": "1998 to 2011",
+   "conditionNote": "no remodel found"
   },
   {
    "name": "252 Hurston Cir",
@@ -123,7 +132,10 @@
      "site": "Apartments.com",
      "url": "https://www.apartments.com/252-hurston-circle-charlotte-nc/1jgb3v5/"
     }
-   ]
+   ],
+   "condition": "Mix",
+   "built": "2006",
+   "conditionNote": "granite kitchen"
   },
   {
    "name": "Enderly Towns, 4076 Enderly Towns Ln",
@@ -155,7 +167,10 @@
      "site": "Apartments.com",
      "url": "https://www.apartments.com/enderly-towns-charlotte-nc/78blnqw/"
     }
-   ]
+   ],
+   "condition": "New",
+   "built": "2012 or later",
+   "conditionNote": ""
   },
   {
    "name": "The Townes at Five Points, 637 Ethridge Pl",
@@ -175,7 +190,10 @@
      "site": "Redfin",
      "url": "https://www.redfin.com/NC/Charlotte/637-Ethridge-Pl-28216/home/188343332"
     }
-   ]
+   ],
+   "condition": "Not sure",
+   "built": null,
+   "conditionNote": "year not found"
   },
   {
    "name": "1314 Kenilworth Ave",
@@ -203,7 +221,10 @@
      "site": "Homes.com",
      "url": "https://www.homes.com/property/1314-kenilworth-ave-charlotte-nc/3z399qgvvhy3m/"
     }
-   ]
+   ],
+   "condition": "Remodeled",
+   "built": "2005",
+   "conditionNote": "2024 sale listing says updated"
   },
   {
    "name": "701 Royal Ct",
@@ -227,7 +248,10 @@
      "site": "Homes.com",
      "url": "https://www.homes.com/property/701-royal-ct-charlotte-nc/ncssrmqjpkn1t/"
     }
-   ]
+   ],
+   "condition": "Mix",
+   "built": "2009",
+   "conditionNote": "granite and stainless kitchen"
   },
   {
    "name": "Salem Village, 1310 Corton Dr",
@@ -251,7 +275,10 @@
      "site": "Zillow",
      "url": "https://www.zillow.com/homedetails/1310-Corton-Dr-1323-F-Charlotte-NC-28203/467053514_zpid"
     }
-   ]
+   ],
+   "condition": "Mix",
+   "built": "before 1998",
+   "conditionNote": "some units remodeled, so ask which"
   },
   {
    "name": "2017 Kenilworth Ave",
@@ -275,7 +302,10 @@
      "site": "Zillow",
      "url": "https://www.zillow.com/homedetails/2017-Kenilworth-Ave-Charlotte-NC-28203/6243528_zpid"
     }
-   ]
+   ],
+   "condition": "Not sure",
+   "built": null,
+   "conditionNote": "year not found"
   },
   {
    "name": "The Perch, 719 Gesco St",
@@ -295,7 +325,10 @@
      "site": "Redfin",
      "url": "https://www.redfin.com/NC/Charlotte/719-Gesco-St-28208/home/193319642"
     }
-   ]
+   ],
+   "condition": "New",
+   "built": null,
+   "conditionNote": "recently built"
   },
   {
    "name": "Vera at Savona Mill, 725 Savona Mill Ln",
@@ -315,7 +348,10 @@
      "site": "Redfin",
      "url": "https://www.redfin.com/NC/Charlotte/Vera-at-Savona-Mill/apartment/196956486"
     }
-   ]
+   ],
+   "condition": "New",
+   "built": "about 2025",
+   "conditionNote": ""
   },
   {
    "name": "1516 Cleveland Ave",
@@ -335,7 +371,10 @@
      "site": "Rent Bottomline",
      "url": "https://www.rentbottomline.com/_system/listings/581/1516-Cleveland-Ave-Charlotte-NC-28203-US"
     }
-   ]
+   ],
+   "condition": "Remodeled",
+   "built": null,
+   "conditionNote": "listing says updated interior"
   },
   {
    "name": "1025 Wesley Terrace Ave",
@@ -355,7 +394,10 @@
      "site": "Rentable",
      "url": "https://www.rentable.co/charlotte-nc/neighborhoods/wesley-heights"
     }
-   ]
+   ],
+   "condition": "New",
+   "built": "2020",
+   "conditionNote": ""
   },
   {
    "name": "929 Gracie Way",
@@ -375,7 +417,10 @@
      "site": "Zillow",
      "url": "https://www.zillow.com/homedetails/929-Gracie-Way-Charlotte-NC-28204/166844620_zpid"
     }
-   ]
+   ],
+   "condition": "Mix",
+   "built": "about 2004",
+   "conditionNote": "no remodel found"
   },
   {
    "name": "1045 Park West Dr",
@@ -395,7 +440,10 @@
      "site": "Zillow",
      "url": "https://www.zillow.com/homedetails/1045-Park-West-Dr-Charlotte-NC-28209/54494825_zpid"
     }
-   ]
+   ],
+   "condition": "Outdated",
+   "built": "about 1999",
+   "conditionNote": "no remodel found"
   },
   {
    "name": "1116 Bismuth Ln",
@@ -415,7 +463,10 @@
      "site": "Zillow",
      "url": "https://www.zillow.com/homedetails/1116-Bismuth-Ln-Charlotte-NC-28211/450083640_zpid"
     }
-   ]
+   ],
+   "condition": "New",
+   "built": "2025",
+   "conditionNote": ""
   },
   {
    "name": "3518 Saker Ln",
@@ -435,7 +486,10 @@
      "site": "Zillow",
      "url": "https://www.zillow.com/homedetails/3518-Saker-Ln-Charlotte-NC-28211/339868082_zpid"
     }
-   ]
+   ],
+   "condition": "New",
+   "built": "about 2023",
+   "conditionNote": ""
   },
   {
    "name": "4314 Yoruk Forest Ln",
@@ -455,7 +509,10 @@
      "site": "Zillow",
      "url": "https://www.zillow.com/homedetails/4314-Yoruk-Forest-Ln-Charlotte-NC-28211/63813718_zpid"
     }
-   ]
+   ],
+   "condition": "Mix",
+   "built": "1998 to 2011",
+   "conditionNote": "no remodel found"
   },
   {
    "name": "2926 Duvalla Ave",
@@ -475,7 +532,10 @@
      "site": "Zillow",
      "url": "https://www.zillow.com/homedetails/2926-Duvalla-Ave-Charlotte-NC-28209/65026107_zpid"
     }
-   ]
+   ],
+   "condition": "Mix",
+   "built": "about 2002",
+   "conditionNote": "no remodel found"
   },
   {
    "name": "2941 Duvalla Ave",
@@ -495,7 +555,10 @@
      "site": "Zillow",
      "url": "https://www.zillow.com/homedetails/2941-Duvalla-Ave-Charlotte-NC-28209/65026103_zpid"
     }
-   ]
+   ],
+   "condition": "Mix",
+   "built": "about 2002",
+   "conditionNote": "no remodel found"
   },
   {
    "name": "5482 Werburgh St",
@@ -515,7 +578,10 @@
      "site": "Zillow",
      "url": "https://www.zillow.com/homedetails/5482-Werburgh-St-Charlotte-NC-28209/65026057_zpid"
     }
-   ]
+   ],
+   "condition": "Mix",
+   "built": "about 2001",
+   "conditionNote": "no remodel found"
   },
   {
    "name": "225 S Chase St",
@@ -535,7 +601,10 @@
      "site": "Zillow",
      "url": "https://www.zillow.com/homedetails/225-S-Chase-St-Charlotte-NC-28207/6246469_zpid"
     }
-   ]
+   ],
+   "condition": "Remodeled",
+   "built": "1985",
+   "conditionNote": "earlier rental listing says renovated"
   },
   {
    "name": "1323 Queens Rd, Unit 316",
@@ -555,7 +624,10 @@
      "site": "Zillow",
      "url": "https://www.zillow.com/homedetails/1323-Queens-Rd-UNIT-316-Charlotte-NC-28207/6246764_zpid"
     }
-   ]
+   ],
+   "condition": "Outdated",
+   "built": "1970",
+   "conditionNote": "no remodel found for this unit"
   },
   {
    "name": "511 Queens, 511 Queens Rd",
@@ -575,7 +647,10 @@
      "site": "Zillow",
      "url": "https://www.zillow.com/homedetails/511-Queens-Rd-1-201-Charlotte-NC-28207/2076685348_zpid"
     }
-   ]
+   ],
+   "condition": "New",
+   "built": "2018",
+   "conditionNote": ""
   },
   {
    "name": "100 N Laurel Ave, Apt 101",
@@ -595,7 +670,10 @@
      "site": "Zillow",
      "url": "https://www.zillow.com/homedetails/100-N-Laurel-Ave-APT-101-Charlotte-NC-28207/83954034_zpid"
     }
-   ]
+   ],
+   "condition": "Mix",
+   "built": "2007",
+   "conditionNote": "no remodel found"
   },
   {
    "name": "1708 Dilworth Rd W, Apt 8",
@@ -615,7 +693,10 @@
      "site": "Zillow",
      "url": "https://www.zillow.com/homedetails/1708-Dilworth-Rd-W-APT-8-Charlotte-NC-28203/2091238795_zpid"
     }
-   ]
+   ],
+   "condition": "Not sure",
+   "built": null,
+   "conditionNote": "year not found"
   },
   {
    "name": "301 Hurston Cir",
@@ -635,7 +716,10 @@
      "site": "Zillow",
      "url": "https://www.zillow.com/homedetails/301-Hurston-Cir-Charlotte-NC-28208/2070491803_zpid"
     }
-   ]
+   ],
+   "condition": "Mix",
+   "built": "2007",
+   "conditionNote": "no remodel found"
   },
   {
    "name": "1715 Cannon View Ln",
@@ -655,7 +739,10 @@
      "site": "Zillow",
      "url": "https://www.zillow.com/homedetails/1715-Cannon-View-Ln-Charlotte-NC-28208/338426722_zpid"
     }
-   ]
+   ],
+   "condition": "New",
+   "built": "about 2019",
+   "conditionNote": ""
   },
   {
    "name": "1645 Cannon View Ln",
@@ -675,7 +762,10 @@
      "site": "Apartments.com",
      "url": "https://www.apartments.com/1645-cannon-view-ln-charlotte-nc/qjr7j0w/"
     }
-   ]
+   ],
+   "condition": "New",
+   "built": "about 2019",
+   "conditionNote": ""
   },
   {
    "name": "608 Ambassador St",
@@ -695,7 +785,10 @@
      "site": "Apartments.com",
      "url": "https://www.apartments.com/608-ambassador-st-charlotte-nc/wpeq79k/"
     }
-   ]
+   ],
+   "condition": "New",
+   "built": "2024",
+   "conditionNote": ""
   },
   {
    "name": "3426 Avalon Ave",
@@ -715,7 +808,10 @@
      "site": "Zillow",
      "url": "https://www.zillow.com/homedetails/3426-Avalon-Ave-3426-Charlotte-NC-28208/467045096_zpid"
     }
-   ]
+   ],
+   "condition": "New",
+   "built": "2012 or later",
+   "conditionNote": ""
   },
   {
    "name": "614 Woodruff Pl",
@@ -743,7 +839,10 @@
      "site": "Apartments.com",
      "url": "https://www.apartments.com/614-woodruff-pl-charlotte-nc/34z7ynd/"
     }
-   ]
+   ],
+   "condition": "Outdated",
+   "built": "about 1940",
+   "conditionNote": "no remodel found for this unit"
   },
   {
    "name": "Wesley Village, 2715 Wet Stone Way",
@@ -767,7 +866,10 @@
      "site": "Redfin",
      "url": "https://www.redfin.com/NC/Charlotte/Wesley-Village/apartment/177410199"
     }
-   ]
+   ],
+   "condition": "Not sure",
+   "built": null,
+   "conditionNote": "year not found"
   }
  ]
 }

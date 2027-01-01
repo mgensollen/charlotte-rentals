@@ -11,7 +11,7 @@ header{padding:12px 16px;background:#fff;border-bottom:1px solid #d5dcda}
 h1{font-size:20px;margin:0}header p{margin:2px 0 10px;color:#53636c;font-size:14px}
 .filters{display:flex;gap:8px;flex-wrap:wrap}
 select{font:inherit;padding:8px;min-height:44px;border:1px solid #aab6b3;border-radius:6px;background:#fff;color:inherit;flex:1 1 130px;max-width:220px}
-main{display:grid;grid-template-columns:400px 1fr;height:calc(100vh - 130px)}
+body{display:flex;flex-direction:column;min-height:100vh}main{display:grid;grid-template-columns:400px 1fr;flex:1;height:0;min-height:480px}
 #list{overflow:auto;padding:12px}#map{height:100%;min-height:320px;z-index:0}
 .card{background:#fff;border:1px solid #d5dcda;border-radius:8px;padding:12px;margin-bottom:10px}
 .card h2{font-size:16px;margin:0}.rent{font-weight:700;font-size:18px}
@@ -21,7 +21,11 @@ main{display:grid;grid-template-columns:400px 1fr;height:calc(100vh - 130px)}
 .links a{color:#fff!important}.show{border:1px solid #aab6b3;background:#fff;color:#1d2a33;cursor:pointer}
 a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid #f2a900;outline-offset:2px}
 .pin{color:#fff;font:700 12px/24px system-ui,sans-serif;text-align:center;border:2px solid #fff;border-radius:14px;box-shadow:0 1px 4px #0007;white-space:nowrap}
-@media(max-width:800px){main{display:block;height:auto}#map{height:55vh}#list{overflow:visible}}
+@media(max-width:800px){main{display:block;height:auto;flex:none}#map{height:55vh}#list{overflow:visible}}
+.conds{border:0;padding:0;margin:10px 0 0;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
+.conds legend{float:left;font-weight:600;font-size:14px;margin-right:4px;padding:0}
+.conds label{display:inline-flex;align-items:center;gap:6px;min-height:36px;font-size:15px}.conds input{width:20px;height:20px;accent-color:#0057c2}
+.key{font-size:13px;color:#53636c;margin:4px 0 0}
 </style></head><body>
 <header><h1>Charlotte rental map</h1><p id="count">Loading homes…</p>
 <div class="filters">
@@ -29,7 +33,10 @@ a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid #f2a
 <select id="area" aria-label="Area"><option value="">All areas</option></select>
 <select id="beds" aria-label="Bedrooms"><option value="0">2+ beds</option><option value="3">3+ beds</option></select>
 <select id="rent" aria-label="Maximum rent"><option value="99999">Any rent</option><option>2000</option><option>2500</option><option>2750</option></select>
-</div></header>
+</div>
+<fieldset class="conds" id="conds"><legend>Condition</legend>
+<label><input type="checkbox" value="New" checked>New</label><label><input type="checkbox" value="Remodeled" checked>Remodeled</label><label><input type="checkbox" value="Mix" checked>Mix</label><label><input type="checkbox" value="Outdated">Outdated</label><label><input type="checkbox" value="Not sure" checked>Not sure</label></fieldset>
+<details class="key"><summary>What these mean</summary>New: built 2012 or later. Remodeled: a listing says it was updated. Mix: built 2000 to 2011, or partly updated. Outdated: built before 2000 with no remodel found. These come from listing text and building age, not photos.</details></header>
 <main><section id="list" aria-label="Homes"></section><div id="map" aria-label="Map of homes"></div></main>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script>
@@ -44,6 +51,7 @@ const layer=L.layerGroup().addTo(map);let homes=[];
 function body(h,pinned){
  const d=el("div");d.append(el("h2","",h.name),el("div","rent",(h.from?"From ":"")+money(h.rent)+"/mo"));
  d.append(el("div","meta",[h.beds+" beds",h.baths&&h.baths+" baths",h.sqft&&h.sqft.toLocaleString("en-US")+" sq ft",h.type].filter(Boolean).join(" · ")),el("div","meta",h.area));
+ const cn=h.condition||"Not sure";d.append(el("div","meta","Condition: "+[cn,h.built&&"built "+h.built,h.conditionNote].filter(Boolean).join(", ")));
  if(h.listing!=="Listed")d.append(el("div","meta warn",h.listing+": check that it's still available"));
  if(h.note)d.append(el("div","meta",h.note));
  const l=el("div","links");
@@ -51,7 +59,9 @@ function body(h,pinned){
  d.append(l);return d}
 function draw(fit){
  const s=$("site").value,a=$("area").value,b=+$("beds").value,r=+$("rent").value;
- const v=homes.filter(h=>h.listing!=="Gone"&&(!s||h.links.some(k=>k.site===s))&&(!a||h.area===a)&&h.beds>=b&&h.rent<=r).sort((x,y)=>x.rent-y.rent);
+ const on=new Set([...document.querySelectorAll("#conds input:checked")].map(i=>i.value));
+ const base=homes.filter(h=>h.listing!=="Gone"&&(!s||h.links.some(k=>k.site===s))&&(!a||h.area===a)&&h.beds>=b&&h.rent<=r);
+ const v=base.filter(h=>on.has(h.condition||"Not sure")).sort((x,y)=>x.rent-y.rent),hid=base.length-v.length;
  layer.clearLayers();$("list").replaceChildren();const pts=[];
  for(const h of v){const c=el("article","card");c.append(body(h));
   if(h.lat!=null){const p=el("div","pin",money(h.rent));p.style.background=color(s||h.links[0].site);
@@ -60,10 +70,10 @@ function draw(fit){
   else c.append(el("div","meta","Not pinned: map location not found"));
   $("list").append(c)}
  if(!v.length)$("list").append(el("p","","No homes match. Try a wider filter."));
- $("count").textContent=`${v.length} homes, ${pts.length} on the map. Updated ${homes.updated}. Confirm price and fees on the listing.`;
+ $("count").textContent=`${v.length} homes, ${pts.length} on the map${hid?`, ${hid} hidden by condition`:""}. Updated ${homes.updated}. Confirm price and fees on the listing.`;
  if(fit&&pts.length)map.fitBounds(pts,{padding:[35,35],maxZoom:15})}
 fetch("homes.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{homes=d.homes;homes.updated=d.updated;
  const add=(id,x)=>[...new Set(x)].sort().forEach(t=>$(id).append(new Option(t,t)));
  add("site",homes.flatMap(h=>h.links.map(k=>k.site)));add("area",homes.map(h=>h.area));
- for(const i of["site","area","beds","rent"])$(i).onchange=()=>draw(true);draw(true)}).catch(()=>$("count").textContent="The homes could not be loaded. Refresh to try again.");
+ for(const i of["site","area","beds","rent"])$(i).onchange=()=>draw(true);$("conds").onchange=()=>draw(true);draw(true)}).catch(()=>$("count").textContent="The homes could not be loaded. Refresh to try again.");
 </script></body></html>
