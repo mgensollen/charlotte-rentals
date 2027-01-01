@@ -1,0 +1,773 @@
+{
+ "updated": "2027-01-01",
+ "homes": [
+  {
+   "name": "469 Hurston Cir",
+   "area": "Wesley Heights",
+   "lat": 35.234123,
+   "lng": -80.86659,
+   "rent": 2200,
+   "from": false,
+   "beds": 2,
+   "baths": 2.5,
+   "sqft": 1244,
+   "type": "Townhome",
+   "note": "Updated, two stories, greenway nearby.",
+   "listing": "Listed",
+   "links": [
+    {
+     "site": "Homes.com",
+     "url": "https://www.homes.com/property/469-hurston-cir-charlotte-nc/g1v58v3b4regq/"
+    },
+    {
+     "site": "Zillow",
+     "url": "https://www.zillow.com/homedetails/469-Hurston-Cir-1-Charlotte-NC-28208/467246846_zpid"
+    },
+    {
+     "site": "Redfin",
+     "url": "https://www.redfin.com/NC/Charlotte/469-Hurston-Cir-28208/unit-1/home/207451614"
+    },
+    {
+     "site": "Apartments.com",
+     "url": "https://www.apartments.com/469-hurston-circle-charlotte-nc/pdv86xs/"
+    }
+   ]
+  },
+  {
+   "name": "1420 W 4th St",
+   "area": "Wesley Heights",
+   "lat": 35.235461,
+   "lng": -80.8594,
+   "rent": 3000,
+   "from": false,
+   "beds": 3,
+   "baths": 3.5,
+   "sqft": null,
+   "type": "Townhome",
+   "note": "Front porch and a lower-level guest suite or office.",
+   "listing": "Listed",
+   "links": [
+    {
+     "site": "Homes.com",
+     "url": "https://www.homes.com/property/1420-w-4th-st-charlotte-nc/bkcfl9r2zwmkd/"
+    },
+    {
+     "site": "Redfin",
+     "url": "https://www.redfin.com/NC/Charlotte/1420-W-4th-St-28208/home/104197345"
+    },
+    {
+     "site": "Apartments.com",
+     "url": "https://www.apartments.com/1420-w-4th-st-charlotte-nc/4hdt2jj/"
+    }
+   ]
+  },
+  {
+   "name": "1508 Walnut View Dr, Unit 40",
+   "area": "Wesley Heights",
+   "lat": 35.23665,
+   "lng": -80.86041,
+   "rent": 2100,
+   "from": false,
+   "beds": 3,
+   "baths": 3.5,
+   "sqft": 1509,
+   "type": "Townhome",
+   "note": "City views and garage access. Cheap for its size, so see it in person before paying anything.",
+   "listing": "Listed",
+   "links": [
+    {
+     "site": "Homes.com",
+     "url": "https://www.homes.com/property/1508-walnut-view-dr-charlotte-nc-unit-40/6c5n8zvp4xnn7/"
+    },
+    {
+     "site": "Zillow",
+     "url": "https://www.zillow.com/homedetails/1508-Walnut-View-Dr-Charlotte-NC-28208/83970357_zpid"
+    },
+    {
+     "site": "Redfin",
+     "url": "https://www.redfin.com/NC/Charlotte/1508-Walnut-View-Dr-28208/home/44189612"
+    },
+    {
+     "site": "Apartments.com",
+     "url": "https://www.apartments.com/1508-walnut-view-dr-charlotte-nc/403czdk/"
+    }
+   ]
+  },
+  {
+   "name": "252 Hurston Cir",
+   "area": "Wesley Heights",
+   "lat": 35.232903,
+   "lng": -80.867966,
+   "rent": 1995,
+   "from": false,
+   "beds": 2,
+   "baths": 2.5,
+   "sqft": 1187,
+   "type": "Townhome",
+   "note": "Enclosed patio and gas fireplace.",
+   "listing": "Listed",
+   "links": [
+    {
+     "site": "Homes.com",
+     "url": "https://www.homes.com/property/252-hurston-cir-charlotte-nc/pfyzyql657w15/"
+    },
+    {
+     "site": "Zillow",
+     "url": "https://www.zillow.com/homedetails/252-Hurston-Cir-Charlotte-NC-28208/2070336550_zpid"
+    },
+    {
+     "site": "Redfin",
+     "url": "https://www.redfin.com/NC/Charlotte/252-Hurston-Cir-28208/home/44152014"
+    },
+    {
+     "site": "Apartments.com",
+     "url": "https://www.apartments.com/252-hurston-circle-charlotte-nc/1jgb3v5/"
+    }
+   ]
+  },
+  {
+   "name": "Enderly Towns, 4076 Enderly Towns Ln",
+   "area": "Enderly Park",
+   "lat": 35.24404,
+   "lng": -80.88173,
+   "rent": 2195,
+   "from": true,
+   "beds": 3,
+   "baths": 3.5,
+   "sqft": 1711,
+   "type": "Townhome",
+   "note": "Rooftop space, garage, pets OK. Visit the area at night.",
+   "listing": "Listed",
+   "links": [
+    {
+     "site": "RentCafe",
+     "url": "https://www.rentcafe.com/apartments/nc/charlotte/hc-enderly-towns-llc/default.aspx"
+    },
+    {
+     "site": "Zillow",
+     "url": "https://www.zillow.com/homedetails/4076-Enderly-Towns-Ln-16-1172-Charlotte-NC-28208/461429182_zpid"
+    },
+    {
+     "site": "Redfin",
+     "url": "https://www.redfin.com/NC/Charlotte/Enderly-Towns/apartment/189109415"
+    },
+    {
+     "site": "Apartments.com",
+     "url": "https://www.apartments.com/enderly-towns-charlotte-nc/78blnqw/"
+    }
+   ]
+  },
+  {
+   "name": "The Townes at Five Points, 637 Ethridge Pl",
+   "area": "Five Points (28216)",
+   "lat": null,
+   "lng": null,
+   "rent": 1999,
+   "from": true,
+   "beds": 3,
+   "baths": 3.5,
+   "sqft": 1560,
+   "type": "Townhome",
+   "note": "Free rent offer advertised, pets OK. Visit the area at night.",
+   "listing": "Listed",
+   "links": [
+    {
+     "site": "Redfin",
+     "url": "https://www.redfin.com/NC/Charlotte/637-Ethridge-Pl-28216/home/188343332"
+    }
+   ]
+  },
+  {
+   "name": "1314 Kenilworth Ave",
+   "area": "Dilworth",
+   "lat": 35.205727,
+   "lng": -80.8416,
+   "rent": 2750,
+   "from": false,
+   "beds": 2,
+   "baths": 2.5,
+   "sqft": 1360,
+   "type": "Townhome",
+   "note": "Garage and office space.",
+   "listing": "Listed",
+   "links": [
+    {
+     "site": "Apartments.com",
+     "url": "https://www.apartments.com/1314-kenilworth-ave-charlotte-nc/hjexj41/"
+    },
+    {
+     "site": "Zillow",
+     "url": "https://www.zillow.com/homedetails/1314-Kenilworth-Ave-UNIT-218-Charlotte-NC-28203/69568906_zpid"
+    },
+    {
+     "site": "Homes.com",
+     "url": "https://www.homes.com/property/1314-kenilworth-ave-charlotte-nc/3z399qgvvhy3m/"
+    }
+   ]
+  },
+  {
+   "name": "701 Royal Ct",
+   "area": "Dilworth edge (28202)",
+   "lat": 35.216308,
+   "lng": -80.845239,
+   "rent": 2650,
+   "from": false,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 1142,
+   "type": "Condo or townhome",
+   "note": "Corner unit with pool and fitness center.",
+   "listing": "Listed",
+   "links": [
+    {
+     "site": "Apartments.com",
+     "url": "https://www.apartments.com/701-royal-ct-charlotte-nc/sr9v9d6/"
+    },
+    {
+     "site": "Homes.com",
+     "url": "https://www.homes.com/property/701-royal-ct-charlotte-nc/ncssrmqjpkn1t/"
+    }
+   ]
+  },
+  {
+   "name": "Salem Village, 1310 Corton Dr",
+   "area": "Dilworth area (28203)",
+   "lat": 35.196434,
+   "lng": -80.84902,
+   "rent": 1644,
+   "from": true,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 1122,
+   "type": "Apartment or townhome",
+   "note": "3 beds from $1,939. Pool, pets OK.",
+   "listing": "Listed",
+   "links": [
+    {
+     "site": "Apartments.com",
+     "url": "https://www.apartments.com/salem-village-charlotte-nc/dkg0y3j/"
+    },
+    {
+     "site": "Zillow",
+     "url": "https://www.zillow.com/homedetails/1310-Corton-Dr-1323-F-Charlotte-NC-28203/467053514_zpid"
+    }
+   ]
+  },
+  {
+   "name": "2017 Kenilworth Ave",
+   "area": "Dilworth",
+   "lat": 35.199932,
+   "lng": -80.846466,
+   "rent": 1650,
+   "from": false,
+   "beds": 2,
+   "baths": 1,
+   "sqft": 900,
+   "type": "Apartment or townhome",
+   "note": "Small, with one bath. Cats OK.",
+   "listing": "Listed",
+   "links": [
+    {
+     "site": "Apartments.com",
+     "url": "https://www.apartments.com/2017-kenilworth-ave-charlotte-nc/z57v5fy/"
+    },
+    {
+     "site": "Zillow",
+     "url": "https://www.zillow.com/homedetails/2017-Kenilworth-Ave-Charlotte-NC-28203/6243528_zpid"
+    }
+   ]
+  },
+  {
+   "name": "The Perch, 719 Gesco St",
+   "area": "Seversville area",
+   "lat": 35.237051,
+   "lng": -80.867853,
+   "rent": 1775,
+   "from": true,
+   "beds": 2,
+   "baths": null,
+   "sqft": null,
+   "type": "Apartment",
+   "note": "3 beds from $2,515. Free rent offer advertised, pets OK.",
+   "listing": "Listed",
+   "links": [
+    {
+     "site": "Redfin",
+     "url": "https://www.redfin.com/NC/Charlotte/719-Gesco-St-28208/home/193319642"
+    }
+   ]
+  },
+  {
+   "name": "Vera at Savona Mill, 725 Savona Mill Ln",
+   "area": "Seversville area",
+   "lat": null,
+   "lng": null,
+   "rent": 1850,
+   "from": true,
+   "beds": 2,
+   "baths": null,
+   "sqft": null,
+   "type": "Apartment",
+   "note": "In-unit laundry, pets OK.",
+   "listing": "Listed",
+   "links": [
+    {
+     "site": "Redfin",
+     "url": "https://www.redfin.com/NC/Charlotte/Vera-at-Savona-Mill/apartment/196956486"
+    }
+   ]
+  },
+  {
+   "name": "1516 Cleveland Ave",
+   "area": "Dilworth",
+   "lat": 35.213549,
+   "lng": -80.853648,
+   "rent": 2795,
+   "from": false,
+   "beds": 2,
+   "baths": 2.5,
+   "sqft": 1156,
+   "type": "Townhome",
+   "note": "Redfin shows $2,595, so ask which price is current.",
+   "listing": "Unconfirmed",
+   "links": [
+    {
+     "site": "Rent Bottomline",
+     "url": "https://www.rentbottomline.com/_system/listings/581/1516-Cleveland-Ave-Charlotte-NC-28203-US"
+    }
+   ]
+  },
+  {
+   "name": "1025 Wesley Terrace Ave",
+   "area": "Wesley Heights",
+   "lat": null,
+   "lng": null,
+   "rent": 2850,
+   "from": false,
+   "beds": 2,
+   "baths": 2.5,
+   "sqft": 1447,
+   "type": "Townhome",
+   "note": "Rooftop terrace. The price may come from an old listing. Link opens an area page.",
+   "listing": "Unconfirmed",
+   "links": [
+    {
+     "site": "Rentable",
+     "url": "https://www.rentable.co/charlotte-nc/neighborhoods/wesley-heights"
+    }
+   ]
+  },
+  {
+   "name": "929 Gracie Way",
+   "area": "Elizabeth",
+   "lat": 35.21799,
+   "lng": -80.820526,
+   "rent": 2300,
+   "from": false,
+   "beds": 3,
+   "baths": 2.5,
+   "sqft": 1549,
+   "type": "Townhome",
+   "note": "",
+   "listing": "Listed",
+   "links": [
+    {
+     "site": "Zillow",
+     "url": "https://www.zillow.com/homedetails/929-Gracie-Way-Charlotte-NC-28204/166844620_zpid"
+    }
+   ]
+  },
+  {
+   "name": "1045 Park West Dr",
+   "area": "Dilworth / Sedgefield edge",
+   "lat": 35.195145,
+   "lng": -80.85318,
+   "rent": 2300,
+   "from": false,
+   "beds": 2,
+   "baths": 2.5,
+   "sqft": 1170,
+   "type": "Townhome",
+   "note": "",
+   "listing": "Listed",
+   "links": [
+    {
+     "site": "Zillow",
+     "url": "https://www.zillow.com/homedetails/1045-Park-West-Dr-Charlotte-NC-28209/54494825_zpid"
+    }
+   ]
+  },
+  {
+   "name": "1116 Bismuth Ln",
+   "area": "Cotswold area (28211)",
+   "lat": 35.18632,
+   "lng": -80.785095,
+   "rent": 2350,
+   "from": false,
+   "beds": 3,
+   "baths": 3.5,
+   "sqft": 1575,
+   "type": "Townhome",
+   "note": "",
+   "listing": "Listed",
+   "links": [
+    {
+     "site": "Zillow",
+     "url": "https://www.zillow.com/homedetails/1116-Bismuth-Ln-Charlotte-NC-28211/450083640_zpid"
+    }
+   ]
+  },
+  {
+   "name": "3518 Saker Ln",
+   "area": "Cotswold area (28211)",
+   "lat": 35.18271,
+   "lng": -80.7807,
+   "rent": 2915,
+   "from": false,
+   "beds": 3,
+   "baths": 4.5,
+   "sqft": 1879,
+   "type": "Townhome",
+   "note": "",
+   "listing": "Listed",
+   "links": [
+    {
+     "site": "Zillow",
+     "url": "https://www.zillow.com/homedetails/3518-Saker-Ln-Charlotte-NC-28211/339868082_zpid"
+    }
+   ]
+  },
+  {
+   "name": "4314 Yoruk Forest Ln",
+   "area": "Cotswold area (28211)",
+   "lat": 35.187115,
+   "lng": -80.78967,
+   "rent": 1995,
+   "from": false,
+   "beds": 3,
+   "baths": 2.5,
+   "sqft": 1438,
+   "type": "Townhome",
+   "note": "",
+   "listing": "Listed",
+   "links": [
+    {
+     "site": "Zillow",
+     "url": "https://www.zillow.com/homedetails/4314-Yoruk-Forest-Ln-Charlotte-NC-28211/63813718_zpid"
+    }
+   ]
+  },
+  {
+   "name": "2926 Duvalla Ave",
+   "area": "SouthPark",
+   "lat": 35.15546,
+   "lng": -80.85081,
+   "rent": 2850,
+   "from": false,
+   "beds": 2,
+   "baths": 2.5,
+   "sqft": 1850,
+   "type": "Townhome",
+   "note": "",
+   "listing": "Listed",
+   "links": [
+    {
+     "site": "Zillow",
+     "url": "https://www.zillow.com/homedetails/2926-Duvalla-Ave-Charlotte-NC-28209/65026107_zpid"
+    }
+   ]
+  },
+  {
+   "name": "2941 Duvalla Ave",
+   "area": "SouthPark",
+   "lat": 35.15522,
+   "lng": -80.85044,
+   "rent": 2850,
+   "from": false,
+   "beds": 4,
+   "baths": 3,
+   "sqft": null,
+   "type": "Townhome",
+   "note": "2 full and 2 half baths.",
+   "listing": "Listed",
+   "links": [
+    {
+     "site": "Zillow",
+     "url": "https://www.zillow.com/homedetails/2941-Duvalla-Ave-Charlotte-NC-28209/65026103_zpid"
+    }
+   ]
+  },
+  {
+   "name": "5482 Werburgh St",
+   "area": "SouthPark",
+   "lat": 35.155247,
+   "lng": -80.84962,
+   "rent": 2700,
+   "from": false,
+   "beds": 2,
+   "baths": null,
+   "sqft": 1926,
+   "type": "Townhome",
+   "note": "Zillow shows 4 baths for 2 beds, so confirm the layout.",
+   "listing": "Listed",
+   "links": [
+    {
+     "site": "Zillow",
+     "url": "https://www.zillow.com/homedetails/5482-Werburgh-St-Charlotte-NC-28209/65026057_zpid"
+    }
+   ]
+  },
+  {
+   "name": "225 S Chase St",
+   "area": "Myers Park area (28207)",
+   "lat": 35.20648,
+   "lng": -80.823166,
+   "rent": 2950,
+   "from": false,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 1725,
+   "type": "Condo",
+   "note": "",
+   "listing": "Listed",
+   "links": [
+    {
+     "site": "Zillow",
+     "url": "https://www.zillow.com/homedetails/225-S-Chase-St-Charlotte-NC-28207/6246469_zpid"
+    }
+   ]
+  },
+  {
+   "name": "1323 Queens Rd, Unit 316",
+   "area": "Myers Park",
+   "lat": 35.197205,
+   "lng": -80.8275,
+   "rent": 2195,
+   "from": false,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 1066,
+   "type": "Apartment",
+   "note": "Price includes required fees.",
+   "listing": "Listed",
+   "links": [
+    {
+     "site": "Zillow",
+     "url": "https://www.zillow.com/homedetails/1323-Queens-Rd-UNIT-316-Charlotte-NC-28207/6246764_zpid"
+    }
+   ]
+  },
+  {
+   "name": "511 Queens, 511 Queens Rd",
+   "area": "Myers Park",
+   "lat": 35.206837,
+   "lng": -80.82713,
+   "rent": 2195,
+   "from": true,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 1094,
+   "type": "Apartment",
+   "note": "Some units have 3 beds.",
+   "listing": "Listed",
+   "links": [
+    {
+     "site": "Zillow",
+     "url": "https://www.zillow.com/homedetails/511-Queens-Rd-1-201-Charlotte-NC-28207/2076685348_zpid"
+    }
+   ]
+  },
+  {
+   "name": "100 N Laurel Ave, Apt 101",
+   "area": "Elizabeth / Eastover edge",
+   "lat": 35.20436,
+   "lng": -80.81789,
+   "rent": 1995,
+   "from": false,
+   "beds": 2,
+   "baths": 2.5,
+   "sqft": 1166,
+   "type": "Townhome",
+   "note": "Apt 108 in the same building is $2,200.",
+   "listing": "Listed",
+   "links": [
+    {
+     "site": "Zillow",
+     "url": "https://www.zillow.com/homedetails/100-N-Laurel-Ave-APT-101-Charlotte-NC-28207/83954034_zpid"
+    }
+   ]
+  },
+  {
+   "name": "1708 Dilworth Rd W, Apt 8",
+   "area": "Dilworth",
+   "lat": 35.20576,
+   "lng": -80.84822,
+   "rent": 2100,
+   "from": false,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 1000,
+   "type": "Apartment",
+   "note": "",
+   "listing": "Listed",
+   "links": [
+    {
+     "site": "Zillow",
+     "url": "https://www.zillow.com/homedetails/1708-Dilworth-Rd-W-APT-8-Charlotte-NC-28203/2091238795_zpid"
+    }
+   ]
+  },
+  {
+   "name": "301 Hurston Cir",
+   "area": "Wesley Heights",
+   "lat": 35.233414,
+   "lng": -80.86833,
+   "rent": 2300,
+   "from": false,
+   "beds": 2,
+   "baths": 2.5,
+   "sqft": 1181,
+   "type": "Townhome",
+   "note": "",
+   "listing": "Listed",
+   "links": [
+    {
+     "site": "Zillow",
+     "url": "https://www.zillow.com/homedetails/301-Hurston-Cir-Charlotte-NC-28208/2070491803_zpid"
+    }
+   ]
+  },
+  {
+   "name": "1715 Cannon View Ln",
+   "area": "Seversville area",
+   "lat": 35.23805,
+   "lng": -80.86044,
+   "rent": 2450,
+   "from": false,
+   "beds": 2,
+   "baths": 2.5,
+   "sqft": 1226,
+   "type": "Townhome",
+   "note": "Price includes required fees.",
+   "listing": "Listed",
+   "links": [
+    {
+     "site": "Zillow",
+     "url": "https://www.zillow.com/homedetails/1715-Cannon-View-Ln-Charlotte-NC-28208/338426722_zpid"
+    }
+   ]
+  },
+  {
+   "name": "1645 Cannon View Ln",
+   "area": "Seversville area",
+   "lat": 35.237606,
+   "lng": -80.86048,
+   "rent": 2100,
+   "from": false,
+   "beds": 2,
+   "baths": 2.5,
+   "sqft": null,
+   "type": "Townhome",
+   "note": "",
+   "listing": "Listed",
+   "links": [
+    {
+     "site": "Apartments.com",
+     "url": "https://www.apartments.com/1645-cannon-view-ln-charlotte-nc/qjr7j0w/"
+    }
+   ]
+  },
+  {
+   "name": "608 Ambassador St",
+   "area": "West side (28208)",
+   "lat": 35.242394,
+   "lng": -80.872082,
+   "rent": 2895,
+   "from": false,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 2040,
+   "type": "Townhome",
+   "note": "Fireplace and walk-in closets.",
+   "listing": "Listed",
+   "links": [
+    {
+     "site": "Apartments.com",
+     "url": "https://www.apartments.com/608-ambassador-st-charlotte-nc/wpeq79k/"
+    }
+   ]
+  },
+  {
+   "name": "3426 Avalon Ave",
+   "area": "Enderly Park",
+   "lat": 35.24615,
+   "lng": -80.88365,
+   "rent": 2300,
+   "from": false,
+   "beds": 3,
+   "baths": 2.5,
+   "sqft": 1690,
+   "type": "Townhome",
+   "note": "Visit the area at night.",
+   "listing": "Listed",
+   "links": [
+    {
+     "site": "Zillow",
+     "url": "https://www.zillow.com/homedetails/3426-Avalon-Ave-3426-Charlotte-NC-28208/467045096_zpid"
+    }
+   ]
+  },
+  {
+   "name": "614 Woodruff Pl",
+   "area": "Wesley Heights",
+   "lat": 35.23378,
+   "lng": -80.86554,
+   "rent": 1795,
+   "from": false,
+   "beds": 2,
+   "baths": 1.5,
+   "sqft": 1450,
+   "type": "Townhome or duplex",
+   "note": "",
+   "listing": "Listed",
+   "links": [
+    {
+     "site": "Zillow",
+     "url": "https://www.zillow.com/homedetails/614-Woodruff-Pl-Charlotte-NC-28208/6181113_zpid"
+    },
+    {
+     "site": "Redfin",
+     "url": "https://www.redfin.com/NC/Charlotte/614-Woodruff-Pl-28208/home/43918908"
+    },
+    {
+     "site": "Apartments.com",
+     "url": "https://www.apartments.com/614-woodruff-pl-charlotte-nc/34z7ynd/"
+    }
+   ]
+  },
+  {
+   "name": "Wesley Village, 2715 Wet Stone Way",
+   "area": "Wesley Heights",
+   "lat": 35.232616,
+   "lng": -80.87021,
+   "rent": 1742,
+   "from": true,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 1119,
+   "type": "Apartment",
+   "note": "3 beds also available. Price includes required fees.",
+   "listing": "Listed",
+   "links": [
+    {
+     "site": "Zillow",
+     "url": "https://www.zillow.com/homedetails/2715-Wet-Stone-Way-2107-203-Charlotte-NC-28208/340014025_zpid"
+    },
+    {
+     "site": "Redfin",
+     "url": "https://www.redfin.com/NC/Charlotte/Wesley-Village/apartment/177410199"
+    }
+   ]
+  }
+ ]
+}
